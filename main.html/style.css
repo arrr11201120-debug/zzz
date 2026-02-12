@@ -1,0 +1,139 @@
+header {
+    display: flex;
+    gap: 80px;
+    align-items: center;
+    justify-content: center ;
+    height: 90px;
+   
+}
+a{
+    text-decoration: none;
+}
+.ggg{
+    width: 130px;
+    height: 40px;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+.ff{
+  background-color: rgba(236, 231, 228, 1);
+  display: flex;
+  gap: 290px;
+
+}
+.dd{
+    font-size: 70px;
+}
+.ll{
+    margin-left: 60px;
+}
+.ccc{
+    display: flex;
+    gap: 100px;
+    margin-left: 400px;
+}
+.dddd{
+    background-image: url(./asetss/Frame\ -\ 2026-02-03T132725.514.svg);
+    width: 1440px;
+    height: 600px;
+    
+    
+}
+.ffff{
+    margin-left: 1000px;
+   
+}
+.hhh{
+    display: flex;
+}
+.vvv{
+    display: flex;
+    gap: 200px;
+    text-align: center;
+    margin-left: 250px;
+    color: rgb(125, 125, 125);
+}
+.ffg{
+    margin-left: 600px;
+    margin-top: 100px;
+}
+.gggg{
+    margin-left: 100px;
+}
+.dddl{
+    background-image: url(./asetss/Frame\ \(100\).svg);
+    width: 1440px;
+    height: 600px;
+    margin-left: 30px;
+}
+.tt{
+    background-color:rgba(64, 62, 59, 1);
+    color: white;
+    display: flex;
+    gap: 200px;
+  
+}
+.dds{
+    margin-left: 100px;
+    text-align: start;
+}
+.ffk{
+    background-image: url(./asetss/Frame\ -\ 2026-02-03T130450.495.svg);
+    width: 1480px;
+    height: 600px;
+    background-repeat: no-repeat;
+}
+.aass{
+    background-color:rgba(206, 196, 188, 1);
+   height: 314px;
+   display: flex;
+   gap: 500px;
+   align-items: center;
+}.ffss{
+    font-size: 50px;
+}
+.rr{
+    display: flex;
+    gap: 600px;
+    margin-left: 150px;
+    margin-top: 70px;
+}
+.fd{
+    margin-left: 50px;
+}
+.vvb{
+    color: black;
+}
+.llkj{
+    display: flex;
+    background-color:  rgba(236, 231, 228, 1);
+    gap: 350px;
+}
+.cvvc{
+    width: 800px;
+    height: auto;
+}
+.uiu{
+    color: rgb(0, 0, 0);
+    font-size: 50px;
+}
+.hhjj{
+    color: rgb(113, 112, 112);
+}
+.kjkj{
+    margin-left: 20px;
+}
+.llkd{
+    background-color:  rgba(236, 231, 228, 1);
+    display: flex;
+    gap: 300px;
+    
+
+}
+.knn{
+    width: 800px;
+    height: auto;
+}
